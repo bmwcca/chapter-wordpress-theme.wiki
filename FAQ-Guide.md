@@ -31,3 +31,4 @@ Choose from the following FAQ topics related to managing the BMW CCA Wordpress T
 
 ## Gallery
 * How to connect to outside social media feeds
+    * [Instagram](https://pagely.com/blog/2015/05/instagram-feed-plugin-display-photos-multiple-instagram-accounts-wordpress-website/)
