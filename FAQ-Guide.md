@@ -1,13 +1,11 @@
 Choose from the following FAQ topics related to managing the BMW CCA Wordpress Template.
 
-[Creating Events w/ Divi Builder](http://ggcbmwcca.org/wp-content/uploads/2017/07/How-to-Setup-an-Event-with-Divi-Builder.pdf)
-
 Site Management
 * How to change menus
 * Image guidelines for all types of images
     * Main rotating images
     * Event images
-* How to change footer (copyright)
+* How to change footer
 * How to create a new page
     * Include the different formats of pages
 * How to change the sidebars for what sort of page
@@ -29,6 +27,7 @@ Site Management
 
 ## Calendar
 * How to create an event
+    * [Creating Events w/ Divi Builder](http://ggcbmwcca.org/wp-content/uploads/2017/07/How-to-Setup-an-Event-with-Divi-Builder.pdf)
 
 ## Gallery
 * How to connect to outside social media feeds
