@@ -1,6 +1,6 @@
 Choose from the following FAQ topics related to managing the BMW CCA Wordpress Template.
 
-Site Management
+## Site Management
 * How to change menus
 * Image guidelines for all types of images
     * Main rotating images
