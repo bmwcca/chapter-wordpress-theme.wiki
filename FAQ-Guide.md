@@ -5,6 +5,7 @@ Choose from the following FAQ topics related to managing the BMW CCA Wordpress T
 * Image guidelines for all types of images
     * Rotating Images on Homepage (1200x559)
     * Event Images (885x500)
+    * Chapter Logo (200x101)
 * How to change footer
 * How to create a new page
     * Include the different formats of pages
