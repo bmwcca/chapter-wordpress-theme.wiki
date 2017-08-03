@@ -12,7 +12,16 @@ Choose from the following FAQ topics related to managing the BMW CCA Wordpress T
 * How to change the sidebars for what sort of page
 * How to use the tables
 * How to use the tabs feature
-* Cheat-sheet for plugins
+* Supported Plug-Ins
+    * Divi Builder - Manages the site theme and page layout
+    * [Bloom](http://www.elegantthemes.com/plugins/bloom/) - Supports signing up for email newsletters 
+    * [Content Views](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=content-views-query-and-display-post-page&TB_iframe=true&width=600&height=550) - Used to populate homepage with recent posts and events
+    * [Custom Sidebars](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=custom-sidebars&TB_iframe=true&width=600&height=550) - Handles the display of widgets in the right column
+    * [Justified Image Grid](http://justifiedgrid.com/) - Allows pulling and displaying photos from linked social media platforms (i.e. Facebook, Instagram, Twitter, Flickr, Etc)
+    * [Tablepress](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=tablepress&TB_iframe=true&width=600&height=550) - Helpful for organizing Club Discount information into categories
+    * [The Events Calendar](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=the-events-calendar&TB_iframe=true&width=600&height=550) - Used for creating, editing and displaying club events in calendar and other layouts
+    * [WP Adverts](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=wpadverts&TB_iframe=true&width=600&height=550) - Used for managing classified ads
+    * [PDFj Viewer](http://s22536.p20.sites.pressdns.com/wp-admin/plugin-install.php?tab=plugin-information&plugin=pdfjs-viewer-shortcode&TB_iframe=true&width=600&height=550) - Used for displaying Chapter Newsletters in PDF form
 * How to set up users & description of the types of users
 * How to differentiate from browser to mobile
 
