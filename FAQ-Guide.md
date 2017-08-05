@@ -27,6 +27,7 @@ Choose from the following FAQ topics related to managing the BMW CCA Wordpress T
 
 ## Home Page
 * How to change main rotating images
+    * Navigate to Pages in admin panel and locate home page > Edit
 * How to add text over images
 * How to identify which event is the 'featured event'
 * How to work with carousel images (there is still an issue here with the publish date being what drives the order, not the event date. I had to modify all 100 events to fake publish dates in order for them to display properly. Extremely time consuming!)
